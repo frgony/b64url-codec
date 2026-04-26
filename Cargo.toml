@@ -1,0 +1,17 @@
+[package]
+name = "b64url-codec"
+version = "0.1.0"
+edition = "2021"
+authors = ["frgony"]
+license = "MIT"
+description = "URL-safe base64 codec with a small CLI"
+
+[lib]
+name = "b64url"
+path = "src/lib.rs"
+
+[[bin]]
+name = "b64url"
+path = "src/main.rs"
+
+[dependencies]
